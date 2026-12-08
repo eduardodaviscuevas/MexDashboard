@@ -245,3 +245,22 @@ Refresh started 2026-12-07T00:44:42Z (GitHub Actions run 47724391721); 15 series
   [OK]    trucks_border_total    latest=2026-10-01 n=154   no new data
 Refresh finished 2026-12-07T00:44:59Z: status=ok, ok=15, errors=0; last_successful_refresh_utc=2026-12-07T00:44:59Z
 Manual panel C (broker market data) was NOT refreshed (manual quarterly update).
+==============================================================================
+Refresh started 2026-12-08T06:17:52Z (GitHub Actions run 48001011706); 15 series
+  [OK]    usdmxn_fix             latest=2026-12-07 n=3251  1 new obs, 0 revised obs
+  [OK]    policy_rate            latest=2026-12-08 n=4712  1 new obs, 0 revised obs
+  [OK]    inpc_headline          latest=2026-10-01 n=154   no new data
+  [OK]    inpc_core              latest=2026-10-01 n=154   no new data
+  [OK]    igae                   latest=2026-09-01 n=153   no new data
+  [OK]    manufacturing_ip       latest=2026-09-01 n=153   no new data
+  [OK]    mfg_exports            latest=2026-09-01 n=153   no new data
+  [OK]    trade_balance          latest=2026-10-01 n=154   no new data
+  [OK]    unemployment           latest=2026-10-01 n=154   no new data
+  [OK]    remittances            latest=2026-10-01 n=154   no new data
+  [OK]    enec_production        latest=2026-09-01 n=153   no new data
+  [OK]    trucks_laredo          latest=2026-10-01 n=154   no new data
+  [OK]    trucks_el_paso         latest=2026-10-01 n=154   no new data
+  [OK]    trucks_otay_mesa       latest=2026-10-01 n=153   no new data
+  [OK]    trucks_border_total    latest=2026-10-01 n=154   no new data
+Refresh finished 2026-12-08T06:18:09Z: status=ok, ok=15, errors=0; last_successful_refresh_utc=2026-12-08T06:18:09Z
+Manual panel C (broker market data) was NOT refreshed (manual quarterly update).
