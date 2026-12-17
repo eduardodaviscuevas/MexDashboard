@@ -1,8 +1,8 @@
 {
-  "last_successful_refresh_utc": "2026-12-17T00:39:59Z",
+  "last_successful_refresh_utc": "2026-12-17T22:36:20Z",
   "series": {
     "usdmxn_fix": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:46Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:04Z",
       "meta": {
         "name": "USD/MXN FIX",
         "panel": "A",
@@ -23,15 +23,15 @@
       },
       "status": "ok",
       "error": null,
-      "latest_observation_date": "2026-12-16",
-      "latest_value": 19.966,
+      "latest_observation_date": "2026-12-17",
+      "latest_value": 19.9257,
       "derived_column": null,
-      "n_obs": 3258,
+      "n_obs": 3259,
       "first_observation_date": "2014-01-02",
-      "last_successful_fetch_utc": "2026-12-17T00:39:46Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:04Z"
     },
     "policy_rate": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:47Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:04Z",
       "meta": {
         "name": "Target for the overnight interbank rate",
         "panel": "A",
@@ -57,10 +57,10 @@
       "derived_column": null,
       "n_obs": 4721,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:47Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:04Z"
     },
     "inpc_headline": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:47Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:05Z",
       "meta": {
         "name": "Headline CPI",
         "panel": "A",
@@ -86,10 +86,10 @@
       "derived_column": "yoy_pct",
       "n_obs": 155,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:47Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:05Z"
     },
     "inpc_core": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:49Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:07Z",
       "meta": {
         "name": "Core CPI (subyacente)",
         "panel": "A",
@@ -115,10 +115,10 @@
       "derived_column": "yoy_pct",
       "n_obs": 155,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:49Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:07Z"
     },
     "igae": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:51Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:10Z",
       "meta": {
         "name": "IGAE, total",
         "panel": "A",
@@ -144,10 +144,10 @@
       "derived_column": "yoy_pct",
       "n_obs": 153,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:51Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:10Z"
     },
     "manufacturing_ip": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:52Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:13Z",
       "meta": {
         "name": "Manufacturing (SCIAN 31-33)",
         "panel": "A",
@@ -173,10 +173,10 @@
       "derived_column": "yoy_pct",
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:52Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:13Z"
     },
     "mfg_exports": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:53Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:14Z",
       "meta": {
         "name": "Manufacturing exports (incl. maquila)",
         "panel": "A",
@@ -202,10 +202,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:53Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:14Z"
     },
     "trade_balance": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:54Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:15Z",
       "meta": {
         "name": "Merchandise trade balance (FOB)",
         "panel": "A",
@@ -231,10 +231,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:54Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:15Z"
     },
     "unemployment": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:55Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:16Z",
       "meta": {
         "name": "Unemployment rate, national",
         "panel": "A",
@@ -260,10 +260,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:55Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:16Z"
     },
     "remittances": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:56Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:17Z",
       "meta": {
         "name": "Remittance inflows, total",
         "panel": "A",
@@ -289,10 +289,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:56Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:17Z"
     },
     "enec_production": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:57Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:18Z",
       "meta": {
         "name": "ENEC value of production, total (real index)",
         "panel": "B",
@@ -318,10 +318,10 @@
       "derived_column": "yoy_pct",
       "n_obs": 153,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:57Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:18Z"
     },
     "trucks_laredo": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:58Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:19Z",
       "meta": {
         "name": "Laredo, TX (Nuevo Laredo / Monterrey corridor)",
         "panel": "B",
@@ -347,10 +347,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:58Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:19Z"
     },
     "trucks_el_paso": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:58Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:19Z",
       "meta": {
         "name": "El Paso + Ysleta, TX (Ciudad Juárez)",
         "panel": "B",
@@ -376,10 +376,10 @@
       "derived_column": null,
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:58Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:19Z"
     },
     "trucks_otay_mesa": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:58Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:19Z",
       "meta": {
         "name": "Otay Mesa, CA (Tijuana)",
         "panel": "B",
@@ -405,10 +405,10 @@
       "derived_column": null,
       "n_obs": 153,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:58Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:19Z"
     },
     "trucks_border_total": {
-      "last_fetch_attempt_utc": "2026-12-17T00:39:59Z",
+      "last_fetch_attempt_utc": "2026-12-17T22:36:20Z",
       "meta": {
         "name": "All U.S.-Mexico border ports",
         "panel": "B",
@@ -434,7 +434,7 @@
       "derived_column": "yoy_pct",
       "n_obs": 154,
       "first_observation_date": "2014-01-01",
-      "last_successful_fetch_utc": "2026-12-17T00:39:59Z"
+      "last_successful_fetch_utc": "2026-12-17T22:36:20Z"
     }
   },
   "charts": {
@@ -498,9 +498,9 @@
     }
   },
   "last_run": {
-    "started_utc": "2026-12-17T00:39:46Z",
-    "finished_utc": "2026-12-17T00:39:59Z",
-    "where": "GitHub Actions run 49943362962",
+    "started_utc": "2026-12-17T22:36:04Z",
+    "finished_utc": "2026-12-17T22:36:20Z",
+    "where": "GitHub Actions run 50174402677",
     "status": "ok",
     "series_ok": 15,
     "series_error": 0,
